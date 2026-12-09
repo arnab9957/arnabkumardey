@@ -5,6 +5,8 @@
 export const siteConfig = {
   name: "Arnab Kumar Dey",
   shortName: "Arnab",
+  /** Other names people search for; used in structured data so search engines link them to you. */
+  alternateNames: ["AKD", "arnabkumardey", "Arnab Dey"] as string[],
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
   timezone: { label: "IST", offset: "UTC+5:30", iana: "Asia/Kolkata" },
   availability: {

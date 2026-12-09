@@ -51,6 +51,8 @@ export type Education = {
   id: string;
   degree: Localized;
   institution: string;
+  /** Common short name, e.g. "AGEMC"; shown next to the full name and used in structured data. */
+  shortName?: string;
   period: string;
   grade: string;
   note?: Localized;

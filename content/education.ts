@@ -9,6 +9,7 @@ export const education: Education[] = [
       hi: "बी.टेक, आर्टिफिशियल इंटेलिजेंस",
     },
     institution: "Alipurduar Government Engineering and Management College",
+    shortName: "AGEMC",
     period: "Expected 2028",
     grade: "YGPA 8.19",
   },

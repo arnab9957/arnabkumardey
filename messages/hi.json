@@ -1,8 +1,8 @@
 {
   "_comment": "Machine-assisted Hindi translation. Owner: please review wording before launch. Missing keys fall back to English.",
   "meta": {
-    "title": "अर्णब कुमार दे · एआई इंजीनियर",
-    "description": "एजेंटिक एआई, एलएलएम मूल्यांकन, RAG, LLMOps और MLOps पर केंद्रित एआई इंजीनियरिंग छात्र। सुरक्षित रिट्रीवल-ऑगमेंटेड जनरेशन पर शोध।"
+    "title": "अर्णब कुमार दे (Arnab Kumar Dey, AKD) · एआई इंजीनियर",
+    "description": "अर्णब कुमार दे (Arnab Kumar Dey, AKD): AGEMC, अलीपुरद्वार में बी.टेक एआई छात्र। एजेंटिक एआई, एलएलएम मूल्यांकन, RAG, LLMOps और MLOps पर काम।"
   },
   "nav": {
     "home": "होम",

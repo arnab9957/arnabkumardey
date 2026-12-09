@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { asLocale } from "@/i18n/routing";
 import { JsonLd, pageMetadata } from "@/lib/seo";
-import { personJsonLd } from "@/lib/person-jsonld";
+import { personJsonLd, websiteJsonLd } from "@/lib/person-jsonld";
 import { Hero } from "@/components/sections/hero";
 import { About } from "@/components/sections/about";
 import { Skills } from "@/components/sections/skills";
@@ -42,6 +42,7 @@ export default async function HomePage({ params }: Props) {
 
   return (
     <>
+      <JsonLd data={websiteJsonLd()} />
       <JsonLd data={personJsonLd()} />
       <Hero />
       {/* Below-the-fold sections skip rendering until near the viewport (see .cv-sections in globals.css). */}

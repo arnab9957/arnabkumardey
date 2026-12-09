@@ -1,8 +1,8 @@
 {
   "_comment": "Machine-assisted Bengali translation. Owner: please review wording before launch. Missing keys fall back to English.",
   "meta": {
-    "title": "অর্ণব কুমার দে · এআই ইঞ্জিনিয়ার",
-    "description": "এজেন্টিক এআই, এলএলএম মূল্যায়ন, RAG, LLMOps ও MLOps নিয়ে কাজ করা এআই ইঞ্জিনিয়ারিংয়ের ছাত্র। নিরাপদ রিট্রিভাল-অগমেন্টেড জেনারেশন নিয়ে গবেষণা।"
+    "title": "অর্ণব কুমার দে (Arnab Kumar Dey, AKD) · এআই ইঞ্জিনিয়ার",
+    "description": "অর্ণব কুমার দে (Arnab Kumar Dey, AKD): AGEMC, আলিপুরদুয়ারের বি.টেক এআই ছাত্র। এজেন্টিক এআই, এলএলএম মূল্যায়ন, RAG, LLMOps ও MLOps নিয়ে কাজ করি।"
   },
   "nav": {
     "home": "হোম",

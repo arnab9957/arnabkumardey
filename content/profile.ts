@@ -15,7 +15,7 @@ export const profile = {
   /** Short story for the About section: student → researcher → founder's office. */
   story: [
     {
-      en: "I'm studying for a B.Tech in Artificial Intelligence at Alipurduar Government Engineering and Management College, and completed a Minor in AI from IIT Raipur along the way.",
+      en: "I'm studying for a B.Tech in Artificial Intelligence at Alipurduar Government Engineering and Management College (AGEMC), and completed a Minor in AI from IIT Raipur along the way.",
     },
     {
       en: "As a Research Intern at IEM Kolkata, I worked on secure, domain-adaptive RAG: graph-guided retrieval, trust-aware knowledge access and formal constraint verification for compliance-heavy domains.",

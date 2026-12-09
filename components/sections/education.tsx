@@ -36,7 +36,10 @@ export async function Education({ as }: { as?: "h1" | "h2" }) {
                     className="border-border bg-surface/70 rounded-[14px] border p-5"
                   >
                     <H3 className="text-lg font-semibold">{loc(e.degree, locale)}</H3>
-                    <p className="text-accent">{e.institution}</p>
+                    <p className="text-accent">
+                    {e.institution}
+                    {e.shortName && ` (${e.shortName})`}
+                  </p>
                     <p className="text-fg-muted mt-2 flex flex-wrap gap-x-4 gap-y-1 font-mono text-sm">
                       <span>{e.period}</span>
                       <span className="text-fg">{e.grade}</span>
