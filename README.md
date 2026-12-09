@@ -46,7 +46,7 @@ These are deliberately left for you. Nothing here was invented.
 3. **Missing profile links.** Fill in `socials.neetcode` and `socials.gfg` in `siteConfig.ts`. Empty links are hidden.
 4. **TODOs in content.** Run `grep -rn TODO content siteConfig.ts`. Items include achievement dates, the IRSARGO authors and venue, freelance FAQs and pricing, roadmap ideas and the hiring role. Unknown values were left blank rather than guessed, so some entries show less detail (an achievement without a date, for example), and placeholder entries stay hidden until you complete them.
 5. **Translations.** Bengali and Hindi strings in `messages/bn.json` and `messages/hi.json` were machine-drafted. Please review them, or ask a native speaker to.
-6. **Production URL.** Set `NEXT_PUBLIC_SITE_URL` to the real domain. Canonical URLs, hreflang, the sitemap, RSS and OG images all use it.
+6. **Production URL.** On Vercel this is automatic (the project's production domain). Elsewhere, set `NEXT_PUBLIC_SITE_URL` to the real domain. Canonical URLs, hreflang, the sitemap, RSS and OG images all use it.
 7. **Email.** Set `RESEND_API_KEY` and verify a sending domain (see [Forms and email](#forms-and-email)).
 
 ## Editing content
@@ -226,7 +226,7 @@ Tech and skill icons come from a single SVG sprite (`public/icons.svg`), which k
 
 | Variable               | Required      | Purpose                                                                                    |
 | ---------------------- | ------------- | ------------------------------------------------------------------------------------------ |
-| `NEXT_PUBLIC_SITE_URL` | in production | Public URL, e.g. `https://arnab.dev`. Used for canonical URLs, sitemap, RSS and OG images. |
+| `NEXT_PUBLIC_SITE_URL` | optional on Vercel | Public URL, e.g. `https://arnab.dev`. Used for canonical URLs, sitemap, RSS and OG images. On Vercel it defaults to the project's production domain (your custom domain once it is primary); set it only to override. |
 | `GITHUB_TOKEN`         | recommended   | Read-only token with no scopes. Enables the contribution calendar and raises rate limits.  |
 | `RESEND_API_KEY`       | optional      | Sends form submissions. Without it, forms fall back to `mailto:`.                          |
 | `RESEND_FROM`          | optional      | Verified sender address for Resend.                                                        |
@@ -238,8 +238,8 @@ Never commit `.env.local`.
 
 1. Push the repository to GitHub.
 2. In Vercel, choose **Add New → Project**, import the repo and keep the detected Next.js settings.
-3. Add the environment variables above (at least `NEXT_PUBLIC_SITE_URL`) for Production, and for Preview if you like.
-4. Deploy, then add your custom domain under **Settings → Domains** and update `NEXT_PUBLIC_SITE_URL` to match. Redeploy so canonical URLs and the sitemap pick it up.
+3. Optionally add the environment variables above (none are required) for Production, and for Preview if you like.
+4. Deploy, then add your custom domain under **Settings → Domains**. Redeploy once it is the primary domain, so canonical URLs and the sitemap pick it up.
 5. Analytics and Speed Insights switch on automatically on Vercel. Turn them on in the project's dashboard too.
 
 Pages are statically generated and revalidated in the background (live data every 3 to 6 hours), so a redeploy is only needed when you change code or content.

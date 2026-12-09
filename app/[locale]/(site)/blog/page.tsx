@@ -3,7 +3,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Rss } from "lucide-react";
 import { asLocale } from "@/i18n/routing";
 import { requireFeature } from "@/lib/nav";
-import { getPostMetas } from "@/lib/mdx";
+import { getPostMetas, hasFeed } from "@/lib/mdx";
 import { pageMetadata } from "@/lib/seo";
 import { PageShell } from "@/components/layout/page-shell";
 import { Section } from "@/components/ui/section";
@@ -37,11 +37,13 @@ export default async function BlogPage({ params }: Props) {
         eyebrow={t("sections.blog.eyebrow")}
         title={t("sections.blog.title")}
         action={
-          <Button asChild variant="outline" size="sm">
-            <a href="/rss.xml">
-              <Rss /> {t("blog.rss")}
-            </a>
-          </Button>
+          hasFeed() ? (
+            <Button asChild variant="outline" size="sm">
+              <a href="/rss.xml">
+                <Rss /> {t("blog.rss")}
+              </a>
+            </Button>
+          ) : undefined
         }
       >
         <BlogList posts={getPostMetas()} />

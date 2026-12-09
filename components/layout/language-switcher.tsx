@@ -35,7 +35,10 @@ export function LanguageSwitcher({ compact = false }: { compact?: boolean }) {
           className="gap-1.5"
         >
           <Languages className="size-[1.1rem]" />
-          {!compact && <span className="font-mono text-xs uppercase">{locale}</span>}
+          {/* Code hidden on small phones so the full name fits in the navbar; aria-label keeps it. */}
+          {!compact && (
+            <span className="font-mono text-xs uppercase max-[439px]:hidden">{locale}</span>
+          )}
         </Button>
       </DropdownMenuTrigger>
       <DropdownMenuContent align="end">

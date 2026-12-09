@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { routing } from "@/i18n/routing";
 import { siteConfig } from "@/siteConfig";
+import { hasFeed } from "@/lib/mdx";
 
 /** Path without locale, e.g. "/projects/modelops" or "/" */
 export function localizedUrl(locale: string, path: string) {
@@ -15,7 +16,10 @@ export function alternates(locale: string, path: string): Metadata["alternates"]
       ...Object.fromEntries(routing.locales.map((l) => [l, localizedUrl(l, path)])),
       "x-default": localizedUrl(routing.defaultLocale, path),
     },
-    types: { "application/rss+xml": `${siteConfig.url}/rss.xml` },
+    // Advertise the feed only when it has items.
+    ...(siteConfig.features.blog && hasFeed()
+      ? { types: { "application/rss+xml": `${siteConfig.url}/rss.xml` } }
+      : {}),
   };
 }
 

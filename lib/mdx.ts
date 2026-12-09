@@ -99,6 +99,12 @@ export function getAllPosts(): Post[] {
 export const getPostMetas = (): PostMeta[] =>
   getAllPosts().map(({ content: _c, toc: _t, ...meta }) => meta);
 
+/** Posts that belong in the RSS feed: published only, even in development. */
+export const getFeedPosts = (): PostMeta[] => getPostMetas().filter((p) => !p.draft);
+
+/** RSS links are shown only when the feed has at least one item; an empty feed looks broken. */
+export const hasFeed = () => getFeedPosts().length > 0;
+
 export function getPost(slug: string) {
   const posts = getAllPosts();
   const i = posts.findIndex((p) => p.slug === slug);

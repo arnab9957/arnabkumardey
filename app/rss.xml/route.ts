@@ -1,4 +1,4 @@
-import { getPostMetas } from "@/lib/mdx";
+import { getFeedPosts } from "@/lib/mdx";
 import { siteConfig } from "@/siteConfig";
 import { localizedUrl } from "@/lib/seo";
 
@@ -8,7 +8,7 @@ const esc = (s: string) =>
   s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
 export function GET() {
-  const posts = siteConfig.features.blog ? getPostMetas().filter((p) => !p.draft) : [];
+  const posts = siteConfig.features.blog ? getFeedPosts() : [];
   const items = posts
     .map((p) => {
       const url = localizedUrl("en", `/blog/${p.slug}`);

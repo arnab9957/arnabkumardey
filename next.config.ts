@@ -3,9 +3,18 @@ import createNextIntlPlugin from "next-intl/plugin";
 
 const withNextIntl = createNextIntlPlugin("./i18n/request.ts");
 
+// Public site URL: an explicit NEXT_PUBLIC_SITE_URL wins; on Vercel, fall back to the
+// project's production domain (your custom domain once it is primary), so canonical URLs,
+// the sitemap and OG images are right without any setup. Locally: localhost.
+const siteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL ||
+  (process.env.VERCEL_PROJECT_PRODUCTION_URL
+    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+    : "http://localhost:3000");
+
 const nextConfig: NextConfig = {
   reactStrictMode: true,
-  env: { NEXT_PUBLIC_BUILD_DATE: new Date().toISOString() },
+  env: { NEXT_PUBLIC_BUILD_DATE: new Date().toISOString(), NEXT_PUBLIC_SITE_URL: siteUrl },
   images: {
     formats: ["image/avif", "image/webp"],
     remotePatterns: [

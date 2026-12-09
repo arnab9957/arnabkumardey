@@ -1,6 +1,6 @@
 import { getTranslations } from "next-intl/server";
 import { Rss } from "lucide-react";
-import { getPostMetas } from "@/lib/mdx";
+import { getPostMetas, hasFeed } from "@/lib/mdx";
 import { Link } from "@/i18n/navigation";
 import { Section } from "@/components/ui/section";
 import { Button } from "@/components/ui/button";
@@ -18,11 +18,13 @@ export async function BlogTeaser() {
       title={t("sections.blog.title")}
       action={
         <div className="flex gap-2">
-          <Button asChild variant="ghost" size="sm">
-            <a href="/rss.xml" aria-label={t("blog.rss")}>
-              <Rss />
-            </a>
-          </Button>
+          {hasFeed() && (
+            <Button asChild variant="ghost" size="sm">
+              <a href="/rss.xml" aria-label={t("blog.rss")}>
+                <Rss />
+              </a>
+            </Button>
+          )}
           <Button asChild variant="outline" size="sm">
             <Link href="/blog">{t("common.viewAll")} →</Link>
           </Button>

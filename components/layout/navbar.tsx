@@ -1,7 +1,9 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Image from "next/image";
 import { ChevronDown } from "lucide-react";
+import { siteConfig } from "@/siteConfig";
 import { useTranslations } from "next-intl";
 import { Link, usePathname } from "@/i18n/navigation";
 import { visiblePrimaryNav, visibleSecondaryNav, type NavItem } from "@/lib/nav";
@@ -54,15 +56,17 @@ export function Navbar({ notifications }: { notifications: NotificationItem[] })
       >
         <Link
           href="/"
-          className="font-display flex min-h-11 items-center gap-2 rounded-full px-2 font-bold tracking-tight"
+          className="font-display flex min-h-11 min-w-0 items-center gap-1.5 rounded-full px-1 font-bold tracking-tight sm:gap-2 sm:px-2"
         >
-          <span
-            aria-hidden
-            className="bg-accent text-accent-fg inline-flex size-8 items-center justify-center rounded-lg font-mono text-xs"
-          >
-            AKD
-          </span>
-          <span className="max-sm:sr-only">Arnab</span>
+          <Image
+            src="/avatar.jpg"
+            alt=""
+            width={32}
+            height={32}
+            className="ring-accent/60 size-8 shrink-0 rounded-full object-cover ring-2"
+          />
+          {/* Full name from 360px up; below that only the photo fits beside the controls. */}
+          <span className="text-sm whitespace-nowrap max-[359px]:sr-only sm:text-base">{siteConfig.name}</span>
         </Link>
 
         <ul className="hidden items-center gap-0.5 lg:flex">
