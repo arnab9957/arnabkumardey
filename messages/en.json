@@ -1,0 +1,366 @@
+{
+  "meta": {
+    "title": "Arnab Kumar Dey · AI Engineer",
+    "description": "AI engineering student focused on Agentic AI, LLM evaluation, RAG, LLMOps and MLOps. Research in secure retrieval-augmented generation."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "skills": "Skills",
+    "experience": "Experience",
+    "projects": "Projects",
+    "education": "Education",
+    "achievements": "Achievements",
+    "activity": "Activity",
+    "profiles": "Profiles",
+    "blog": "Blog",
+    "publications": "Publications",
+    "freelance": "Freelance",
+    "hiring": "Hiring",
+    "contact": "Contact",
+    "resume": "Resume",
+    "uses": "Uses",
+    "more": "More",
+    "skipToContent": "Skip to content",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "mainNav": "Main navigation"
+  },
+  "theme": {
+    "toggle": "Toggle colour theme",
+    "light": "Light",
+    "dark": "Dark"
+  },
+  "language": {
+    "label": "Change language",
+    "current": "Current language"
+  },
+  "notifications": {
+    "title": "What's new",
+    "open": "Open notifications",
+    "empty": "You're all caught up.",
+    "markAllRead": "Mark all as read",
+    "unread": "{count, plural, =0 {No unread updates} one {# unread update} other {# unread updates}}",
+    "types": {
+      "announcement": "Announcement",
+      "post": "Blog post",
+      "publication": "Publication"
+    }
+  },
+  "announcement": {
+    "dismiss": "Dismiss announcement",
+    "label": "Announcements"
+  },
+  "hero": {
+    "greeting": "Hi, I'm",
+    "pitch": "I build reliable AI systems: retrieval, evaluation and the pipelines that ship them.",
+    "viewProjects": "View projects",
+    "downloadResume": "Download resume",
+    "hireMe": "Hire me",
+    "scroll": "Scroll",
+    "sceneLabel": "Animated network of glowing nodes representing connected AI agents"
+  },
+  "sections": {
+    "about": {
+      "eyebrow": "01 · About",
+      "title": "From student to researcher to founder's office"
+    },
+    "skills": {
+      "eyebrow": "02 · Skills",
+      "title": "Tools I build with"
+    },
+    "experience": {
+      "eyebrow": "03 · Experience",
+      "title": "Where I've worked"
+    },
+    "projects": {
+      "eyebrow": "04 · Projects",
+      "title": "Selected work"
+    },
+    "education": {
+      "eyebrow": "05 · Education",
+      "title": "Education & career path"
+    },
+    "achievements": {
+      "eyebrow": "06 · Achievements",
+      "title": "Milestones"
+    },
+    "activity": {
+      "eyebrow": "07 · Activity",
+      "title": "What I've been up to"
+    },
+    "profiles": {
+      "eyebrow": "08 · Profiles",
+      "title": "Find me elsewhere"
+    },
+    "blog": {
+      "eyebrow": "Writing",
+      "title": "Blog & thoughts"
+    },
+    "publications": {
+      "eyebrow": "Research",
+      "title": "Publications"
+    },
+    "freelance": {
+      "eyebrow": "Services",
+      "title": "Work with me"
+    },
+    "testimonials": {
+      "eyebrow": "Kind words",
+      "title": "Testimonials"
+    },
+    "hiring": {
+      "eyebrow": "Hiring",
+      "title": "Open roles"
+    },
+    "support": {
+      "eyebrow": "Support",
+      "title": "Support my open-source work"
+    },
+    "contact": {
+      "eyebrow": "Contact",
+      "title": "Let's build something"
+    }
+  },
+  "about": {
+    "now": "Now",
+    "languages": "Languages",
+    "location": "Location",
+    "stats": {
+      "projects": "Projects",
+      "leetcode": "LeetCode solved",
+      "repos": "GitHub repos"
+    },
+    "photoAlt": "Portrait of Arnab Kumar Dey"
+  },
+  "skills": {
+    "legend": "Legend",
+    "levels": {
+      "using": "Using",
+      "exploring": "Exploring",
+      "learning": "Learning"
+    },
+    "levelHint": {
+      "using": "Used in projects or work",
+      "exploring": "Actively trying out",
+      "learning": "Studying now"
+    }
+  },
+  "experience": {
+    "present": "Present"
+  },
+  "projects": {
+    "filterLabel": "Filter projects",
+    "filters": {
+      "all": "All",
+      "ai-llm": "AI & LLM",
+      "mlops": "MLOps",
+      "cv": "CV",
+      "fullstack": "Full-stack",
+      "mobile": "Mobile"
+    },
+    "status": {
+      "research": "Research",
+      "in-progress": "In progress",
+      "completed": "Completed",
+      "live": "Live"
+    },
+    "code": "Code",
+    "live": "Live demo",
+    "details": "Details",
+    "back": "All projects",
+    "highlights": "Highlights",
+    "stack": "Stack",
+    "overview": "Overview",
+    "linksPending": "Links coming soon",
+    "githubTitle": "Live from GitHub",
+    "githubSubtitle": "Most-starred and recently updated public repositories",
+    "stars": "stars",
+    "updated": "Updated",
+    "viewAllRepos": "View all repositories",
+    "noProjects": "No projects in this category yet."
+  },
+  "education": {
+    "learningTitle": "Learning programmes",
+    "learningBadge": "Learning programme",
+    "roadmapTitle": "What I'm thinking about / want to build next",
+    "ideaBadge": "Idea",
+    "roadmapNote": "These are ideas I'm exploring, not finished work."
+  },
+  "activity": {
+    "github": "GitHub contributions",
+    "contributions": "{count} contributions in the last year",
+    "recentEvents": "Recent public activity",
+    "leetcode": "LeetCode",
+    "solved": "Solved",
+    "easy": "Easy",
+    "medium": "Medium",
+    "hard": "Hard",
+    "ranking": "Ranking",
+    "recentSubmissions": "Recent accepted submissions",
+    "linkedin": "LinkedIn posts",
+    "linkedinEmpty": "Posts will appear here soon.",
+    "viewOnLinkedIn": "View on LinkedIn",
+    "teaching": "Teaching & mentoring",
+    "less": "Less",
+    "more": "More",
+    "staticData": "Showing saved data; live data is unavailable right now.",
+    "events": {
+      "PushEvent": "Pushed to",
+      "PullRequestEvent": "Pull request in",
+      "CreateEvent": "Created",
+      "WatchEvent": "Starred",
+      "IssuesEvent": "Issue in",
+      "ForkEvent": "Forked",
+      "ReleaseEvent": "Released",
+      "other": "Activity in"
+    }
+  },
+  "profiles": {
+    "visit": "Visit profile",
+    "comingSoon": "Link coming soon",
+    "repos": "repos",
+    "followers": "followers",
+    "solved": "solved"
+  },
+  "blog": {
+    "readingTime": "{minutes} min read",
+    "toc": "On this page",
+    "allTags": "All",
+    "previous": "Previous",
+    "next": "Next",
+    "back": "All posts",
+    "draft": "Draft",
+    "empty": "No posts yet.",
+    "rss": "RSS feed",
+    "readPost": "Read post"
+  },
+  "publications": {
+    "status": {
+      "published": "Published",
+      "under-review": "Under review",
+      "preprint": "Preprint",
+      "in-progress": "In progress"
+    },
+    "copyBibtex": "Copy BibTeX",
+    "copied": "Copied!",
+    "abstract": "Abstract",
+    "pdf": "PDF",
+    "doi": "DOI",
+    "arxiv": "arXiv",
+    "code": "Code",
+    "empty": "No publications yet."
+  },
+  "freelance": {
+    "intro": "I help teams prototype and harden AI features, and ship the software around them.",
+    "servicesTitle": "Services",
+    "processTitle": "How we'll work",
+    "faqTitle": "FAQ",
+    "pricingTitle": "Pricing",
+    "formTitle": "Start a project",
+    "cta": "Start a project"
+  },
+  "hiring": {
+    "intro": "I'm looking for people to collaborate with.",
+    "requirements": "Requirements",
+    "apply": "Apply",
+    "formTitle": "Apply"
+  },
+  "support": {
+    "intro": "If my open-source work helped you, you can support it here.",
+    "coffee": "Buy me a coffee",
+    "sponsors": "GitHub Sponsors",
+    "upi": "Scan to pay via UPI",
+    "upiAlt": "UPI QR code for donations"
+  },
+  "contact": {
+    "intro": "Have an internship, freelance project, research collaboration or question? Send a message.",
+    "availability": "Availability",
+    "timezone": "Timezone",
+    "copyEmail": "Copy email",
+    "emailCopied": "Email copied to clipboard",
+    "orEmail": "Or email me directly",
+    "socials": "Elsewhere"
+  },
+  "form": {
+    "name": "Name",
+    "email": "Email",
+    "subject": "Subject",
+    "reason": "Reason",
+    "message": "Message",
+    "budget": "Budget range",
+    "timeline": "Timeline",
+    "description": "Project description",
+    "role": "Role",
+    "portfolio": "Portfolio / GitHub link",
+    "send": "Send message",
+    "sending": "Sending…",
+    "submit": "Submit",
+    "success": "Thanks! Your message is on its way. I'll reply soon.",
+    "error": "Something went wrong. Please try again or email me directly.",
+    "rateLimited": "Too many messages. Please wait a few minutes and try again.",
+    "mailtoFallback": "Email isn't configured yet, so your mail app will open instead.",
+    "select": "Select…",
+    "reasons": {
+      "internship": "Internship",
+      "freelance": "Freelance",
+      "collaboration": "Collaboration",
+      "research": "Research",
+      "other": "Other"
+    },
+    "budgets": {
+      "small": "< ₹25k / $300",
+      "medium": "₹25k–₹1L / $300–$1.2k",
+      "large": "> ₹1L / $1.2k",
+      "unsure": "Not sure yet"
+    },
+    "timelines": {
+      "asap": "As soon as possible",
+      "month": "Within a month",
+      "quarter": "1–3 months",
+      "flexible": "Flexible"
+    },
+    "errors": {
+      "required": "This field is required",
+      "email": "Enter a valid email address",
+      "min": "Please write at least {min} characters",
+      "max": "Please keep it under {max} characters",
+      "url": "Enter a valid URL"
+    }
+  },
+  "footer": {
+    "builtWith": "Built with Next.js + Three.js",
+    "lastUpdated": "Last updated",
+    "backToTop": "Back to top",
+    "rights": "All rights reserved.",
+    "navigate": "Navigate",
+    "more": "More",
+    "connect": "Connect"
+  },
+  "status": {
+    "available": "Available",
+    "unavailable": "Not available right now"
+  },
+  "common": {
+    "viewAll": "View all",
+    "readMore": "Read more",
+    "external": "(opens in a new tab)",
+    "loading": "Loading…",
+    "close": "Close"
+  },
+  "resume": {
+    "title": "Resume",
+    "download": "Download PDF",
+    "fallback": "Your browser can't display the PDF inline.",
+    "missing": "The resume PDF isn't published yet. Meanwhile, see my LinkedIn profile."
+  },
+  "uses": {
+    "title": "Uses",
+    "intro": "Tools, software and setup I use day to day."
+  },
+  "notFound": {
+    "title": "Lost in the latent space",
+    "description": "This page doesn't exist, or it moved.",
+    "home": "Back home"
+  }
+}

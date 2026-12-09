@@ -1,0 +1,17 @@
+[
+  {
+    "id": "portfolio-launch",
+    "message": "New portfolio is live: built with Next.js and Three.js.",
+    "type": "info",
+    "startDate": "2026-12-01",
+    "endDate": "2027-01-31"
+  },
+  {
+    "id": "open-to-internships",
+    "message": "Open to AI / ML internships and freelance work. Let's talk.",
+    "link": "/contact",
+    "type": "hiring",
+    "startDate": "2026-12-01",
+    "endDate": "2027-06-30"
+  }
+]

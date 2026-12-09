@@ -1,0 +1,367 @@
+{
+  "_comment": "Machine-assisted Hindi translation. Owner: please review wording before launch. Missing keys fall back to English.",
+  "meta": {
+    "title": "अर्णब कुमार दे · एआई इंजीनियर",
+    "description": "एजेंटिक एआई, एलएलएम मूल्यांकन, RAG, LLMOps और MLOps पर केंद्रित एआई इंजीनियरिंग छात्र। सुरक्षित रिट्रीवल-ऑगमेंटेड जनरेशन पर शोध।"
+  },
+  "nav": {
+    "home": "होम",
+    "about": "परिचय",
+    "skills": "कौशल",
+    "experience": "अनुभव",
+    "projects": "प्रोजेक्ट",
+    "education": "शिक्षा",
+    "achievements": "उपलब्धियाँ",
+    "activity": "गतिविधि",
+    "profiles": "प्रोफ़ाइल",
+    "blog": "ब्लॉग",
+    "publications": "प्रकाशन",
+    "freelance": "फ्रीलांस",
+    "hiring": "भर्ती",
+    "contact": "संपर्क",
+    "resume": "रिज़्यूमे",
+    "uses": "उपयोग",
+    "more": "और",
+    "skipToContent": "मुख्य सामग्री पर जाएँ",
+    "openMenu": "मेनू खोलें",
+    "closeMenu": "मेनू बंद करें",
+    "mainNav": "मुख्य नेविगेशन"
+  },
+  "theme": {
+    "toggle": "रंग थीम बदलें",
+    "light": "लाइट",
+    "dark": "डार्क"
+  },
+  "language": {
+    "label": "भाषा बदलें",
+    "current": "वर्तमान भाषा"
+  },
+  "notifications": {
+    "title": "नया क्या है",
+    "open": "सूचनाएँ खोलें",
+    "empty": "आपने सब देख लिया है।",
+    "markAllRead": "सभी को पढ़ा हुआ चिह्नित करें",
+    "unread": "{count, plural, =0 {कोई अपठित अपडेट नहीं} one {# अपठित अपडेट} other {# अपठित अपडेट}}",
+    "types": {
+      "announcement": "घोषणा",
+      "post": "ब्लॉग पोस्ट",
+      "publication": "प्रकाशन"
+    }
+  },
+  "announcement": {
+    "dismiss": "घोषणा बंद करें",
+    "label": "घोषणाएँ"
+  },
+  "hero": {
+    "greeting": "नमस्ते, मैं हूँ",
+    "pitch": "मैं भरोसेमंद एआई सिस्टम बनाता हूँ: रिट्रीवल, मूल्यांकन और उन्हें लॉन्च करने वाली पाइपलाइन।",
+    "viewProjects": "प्रोजेक्ट देखें",
+    "downloadResume": "रिज़्यूमे डाउनलोड करें",
+    "hireMe": "मुझे हायर करें",
+    "scroll": "स्क्रॉल",
+    "sceneLabel": "जुड़े हुए एआई एजेंटों को दर्शाता चमकते नोड्स का एनिमेटेड नेटवर्क"
+  },
+  "sections": {
+    "about": {
+      "eyebrow": "01 · परिचय",
+      "title": "छात्र से शोधकर्ता, फिर फाउंडर्स ऑफिस तक"
+    },
+    "skills": {
+      "eyebrow": "02 · कौशल",
+      "title": "जिन टूल्स से मैं बनाता हूँ"
+    },
+    "experience": {
+      "eyebrow": "03 · अनुभव",
+      "title": "जहाँ मैंने काम किया"
+    },
+    "projects": {
+      "eyebrow": "04 · प्रोजेक्ट",
+      "title": "चुनिंदा काम"
+    },
+    "education": {
+      "eyebrow": "05 · शिक्षा",
+      "title": "शिक्षा और करियर पथ"
+    },
+    "achievements": {
+      "eyebrow": "06 · उपलब्धियाँ",
+      "title": "मील के पत्थर"
+    },
+    "activity": {
+      "eyebrow": "07 · गतिविधि",
+      "title": "हाल में क्या कर रहा हूँ"
+    },
+    "profiles": {
+      "eyebrow": "08 · प्रोफ़ाइल",
+      "title": "मुझे और कहाँ पाएँ"
+    },
+    "blog": {
+      "eyebrow": "लेखन",
+      "title": "ब्लॉग और विचार"
+    },
+    "publications": {
+      "eyebrow": "शोध",
+      "title": "प्रकाशन"
+    },
+    "freelance": {
+      "eyebrow": "सेवाएँ",
+      "title": "मेरे साथ काम करें"
+    },
+    "testimonials": {
+      "eyebrow": "प्रतिक्रियाएँ",
+      "title": "प्रशंसापत्र"
+    },
+    "hiring": {
+      "eyebrow": "भर्ती",
+      "title": "खुले पद"
+    },
+    "support": {
+      "eyebrow": "सहयोग",
+      "title": "मेरे ओपन-सोर्स काम का समर्थन करें"
+    },
+    "contact": {
+      "eyebrow": "संपर्क",
+      "title": "चलिए कुछ बनाते हैं"
+    }
+  },
+  "about": {
+    "now": "अभी",
+    "languages": "भाषाएँ",
+    "location": "स्थान",
+    "stats": {
+      "projects": "प्रोजेक्ट",
+      "leetcode": "लीटकोड हल",
+      "repos": "गिटहब रिपो"
+    },
+    "photoAlt": "अर्णब कुमार दे का चित्र"
+  },
+  "skills": {
+    "legend": "संकेत",
+    "levels": {
+      "using": "उपयोग में",
+      "exploring": "खोज रहा हूँ",
+      "learning": "सीख रहा हूँ"
+    },
+    "levelHint": {
+      "using": "प्रोजेक्ट या काम में उपयोग किया",
+      "exploring": "सक्रिय रूप से आज़मा रहा हूँ",
+      "learning": "अभी पढ़ रहा हूँ"
+    }
+  },
+  "experience": {
+    "present": "वर्तमान"
+  },
+  "projects": {
+    "filterLabel": "प्रोजेक्ट फ़िल्टर करें",
+    "filters": {
+      "all": "सभी",
+      "ai-llm": "एआई और एलएलएम",
+      "mlops": "MLOps",
+      "cv": "सीवी",
+      "fullstack": "फुल-स्टैक",
+      "mobile": "मोबाइल"
+    },
+    "status": {
+      "research": "शोध",
+      "in-progress": "जारी",
+      "completed": "पूर्ण",
+      "live": "लाइव"
+    },
+    "code": "कोड",
+    "live": "लाइव डेमो",
+    "details": "विवरण",
+    "back": "सभी प्रोजेक्ट",
+    "highlights": "मुख्य बातें",
+    "stack": "तकनीक",
+    "overview": "अवलोकन",
+    "linksPending": "लिंक जल्द आ रहे हैं",
+    "githubTitle": "गिटहब से लाइव",
+    "githubSubtitle": "सबसे ज़्यादा स्टार वाली और हाल में अपडेट हुई पब्लिक रिपॉज़िटरी",
+    "stars": "स्टार",
+    "updated": "अपडेट",
+    "viewAllRepos": "सभी रिपॉज़िटरी देखें",
+    "noProjects": "इस श्रेणी में अभी कोई प्रोजेक्ट नहीं है।"
+  },
+  "education": {
+    "learningTitle": "लर्निंग प्रोग्राम",
+    "learningBadge": "लर्निंग प्रोग्राम",
+    "roadmapTitle": "मैं किस बारे में सोच रहा हूँ / आगे क्या बनाना चाहता हूँ",
+    "ideaBadge": "विचार",
+    "roadmapNote": "ये विचार हैं, पूरे हो चुके काम नहीं।"
+  },
+  "activity": {
+    "github": "गिटहब योगदान",
+    "contributions": "पिछले एक साल में {count} योगदान",
+    "recentEvents": "हाल की पब्लिक गतिविधि",
+    "leetcode": "लीटकोड",
+    "solved": "हल किए",
+    "easy": "आसान",
+    "medium": "मध्यम",
+    "hard": "कठिन",
+    "ranking": "रैंकिंग",
+    "recentSubmissions": "हाल में स्वीकृत सबमिशन",
+    "linkedin": "लिंक्डइन पोस्ट",
+    "linkedinEmpty": "पोस्ट जल्द ही यहाँ दिखेंगी।",
+    "viewOnLinkedIn": "लिंक्डइन पर देखें",
+    "teaching": "शिक्षण और मेंटरिंग",
+    "less": "कम",
+    "more": "ज़्यादा",
+    "staticData": "सहेजा गया डेटा दिखाया जा रहा है; लाइव डेटा अभी उपलब्ध नहीं है।",
+    "events": {
+      "PushEvent": "पुश किया",
+      "PullRequestEvent": "पुल रिक्वेस्ट",
+      "CreateEvent": "बनाया",
+      "WatchEvent": "स्टार किया",
+      "IssuesEvent": "इश्यू",
+      "ForkEvent": "फ़ोर्क किया",
+      "ReleaseEvent": "रिलीज़ किया",
+      "other": "गतिविधि"
+    }
+  },
+  "profiles": {
+    "visit": "प्रोफ़ाइल देखें",
+    "comingSoon": "लिंक जल्द आ रहा है",
+    "repos": "रिपो",
+    "followers": "फ़ॉलोअर",
+    "solved": "हल किए"
+  },
+  "blog": {
+    "readingTime": "{minutes} मिनट में पढ़ें",
+    "toc": "इस पेज पर",
+    "allTags": "सभी",
+    "previous": "पिछला",
+    "next": "अगला",
+    "back": "सभी पोस्ट",
+    "draft": "ड्राफ़्ट",
+    "empty": "अभी कोई पोस्ट नहीं है।",
+    "rss": "आरएसएस फ़ीड",
+    "readPost": "पोस्ट पढ़ें"
+  },
+  "publications": {
+    "status": {
+      "published": "प्रकाशित",
+      "under-review": "समीक्षाधीन",
+      "preprint": "प्रीप्रिंट",
+      "in-progress": "जारी"
+    },
+    "copyBibtex": "BibTeX कॉपी करें",
+    "copied": "कॉपी हो गया!",
+    "abstract": "सार",
+    "pdf": "PDF",
+    "doi": "DOI",
+    "arxiv": "arXiv",
+    "code": "कोड",
+    "empty": "अभी कोई प्रकाशन नहीं है।"
+  },
+  "freelance": {
+    "intro": "मैं टीमों को एआई फ़ीचर का प्रोटोटाइप बनाने, उन्हें मज़बूत करने और उनके आसपास का सॉफ़्टवेयर लॉन्च करने में मदद करता हूँ।",
+    "servicesTitle": "सेवाएँ",
+    "processTitle": "हम कैसे काम करेंगे",
+    "faqTitle": "अक्सर पूछे जाने वाले प्रश्न",
+    "pricingTitle": "मूल्य",
+    "formTitle": "प्रोजेक्ट शुरू करें",
+    "cta": "प्रोजेक्ट शुरू करें"
+  },
+  "hiring": {
+    "intro": "मैं साथ काम करने के लिए लोगों की तलाश में हूँ।",
+    "requirements": "आवश्यकताएँ",
+    "apply": "आवेदन करें",
+    "formTitle": "आवेदन करें"
+  },
+  "support": {
+    "intro": "अगर मेरे ओपन-सोर्स काम से आपको मदद मिली, तो आप यहाँ समर्थन कर सकते हैं।",
+    "coffee": "मुझे एक कॉफ़ी पिलाएँ",
+    "sponsors": "गिटहब स्पॉन्सर्स",
+    "upi": "UPI से भुगतान के लिए स्कैन करें",
+    "upiAlt": "दान के लिए UPI क्यूआर कोड"
+  },
+  "contact": {
+    "intro": "इंटर्नशिप, फ्रीलांस प्रोजेक्ट, शोध सहयोग या कोई सवाल है? संदेश भेजें।",
+    "availability": "उपलब्धता",
+    "timezone": "समय क्षेत्र",
+    "copyEmail": "ईमेल कॉपी करें",
+    "emailCopied": "ईमेल क्लिपबोर्ड पर कॉपी हो गया",
+    "orEmail": "या सीधे ईमेल करें",
+    "socials": "अन्य जगह"
+  },
+  "form": {
+    "name": "नाम",
+    "email": "ईमेल",
+    "subject": "विषय",
+    "reason": "कारण",
+    "message": "संदेश",
+    "budget": "बजट",
+    "timeline": "समय-सीमा",
+    "description": "प्रोजेक्ट का विवरण",
+    "role": "पद",
+    "portfolio": "पोर्टफ़ोलियो / गिटहब लिंक",
+    "send": "संदेश भेजें",
+    "sending": "भेजा जा रहा है…",
+    "submit": "जमा करें",
+    "success": "धन्यवाद! आपका संदेश भेज दिया गया है। जल्द जवाब दूँगा।",
+    "error": "कुछ गड़बड़ हुई। फिर से कोशिश करें या सीधे ईमेल करें।",
+    "rateLimited": "बहुत ज़्यादा संदेश भेजे गए। कुछ मिनट बाद फिर कोशिश करें।",
+    "mailtoFallback": "ईमेल अभी कॉन्फ़िगर नहीं है, इसलिए आपका मेल ऐप खुलेगा।",
+    "select": "चुनें…",
+    "reasons": {
+      "internship": "इंटर्नशिप",
+      "freelance": "फ्रीलांस",
+      "collaboration": "सहयोग",
+      "research": "शोध",
+      "other": "अन्य"
+    },
+    "budgets": {
+      "small": "< ₹25 हज़ार / $300",
+      "medium": "₹25 हज़ार–₹1 लाख / $300–$1.2 हज़ार",
+      "large": "> ₹1 लाख / $1.2 हज़ार",
+      "unsure": "अभी तय नहीं"
+    },
+    "timelines": {
+      "asap": "जितनी जल्दी हो सके",
+      "month": "एक महीने के भीतर",
+      "quarter": "1–3 महीने",
+      "flexible": "लचीला"
+    },
+    "errors": {
+      "required": "यह फ़ील्ड आवश्यक है",
+      "email": "मान्य ईमेल पता लिखें",
+      "min": "कम से कम {min} अक्षर लिखें",
+      "max": "{max} अक्षरों के भीतर रखें",
+      "url": "मान्य URL लिखें"
+    }
+  },
+  "footer": {
+    "builtWith": "Next.js + Three.js से बना",
+    "lastUpdated": "अंतिम अपडेट",
+    "backToTop": "ऊपर जाएँ",
+    "rights": "सर्वाधिकार सुरक्षित।",
+    "navigate": "नेविगेट",
+    "more": "और",
+    "connect": "जुड़ें"
+  },
+  "status": {
+    "available": "उपलब्ध",
+    "unavailable": "अभी उपलब्ध नहीं"
+  },
+  "common": {
+    "viewAll": "सभी देखें",
+    "readMore": "और पढ़ें",
+    "external": "(नए टैब में खुलता है)",
+    "loading": "लोड हो रहा है…",
+    "close": "बंद करें"
+  },
+  "resume": {
+    "title": "रिज़्यूमे",
+    "download": "PDF डाउनलोड करें",
+    "fallback": "आपका ब्राउज़र PDF यहाँ नहीं दिखा सकता।",
+    "missing": "रिज़्यूमे PDF अभी प्रकाशित नहीं हुआ है। तब तक मेरी लिंक्डइन प्रोफ़ाइल देखें।"
+  },
+  "uses": {
+    "title": "उपयोग",
+    "intro": "रोज़ इस्तेमाल होने वाले टूल, सॉफ़्टवेयर और सेटअप।"
+  },
+  "notFound": {
+    "title": "लेटेंट स्पेस में खो गए",
+    "description": "यह पेज मौजूद नहीं है, या हटा दिया गया है।",
+    "home": "होम पर लौटें"
+  }
+}

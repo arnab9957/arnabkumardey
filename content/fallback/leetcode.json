@@ -1,0 +1,49 @@
+{
+  "username": "arnab9957",
+  "ranking": 724462,
+  "solved": {
+    "all": 237,
+    "easy": 115,
+    "medium": 91,
+    "hard": 31
+  },
+  "totals": {
+    "all": 4138,
+    "easy": 979,
+    "medium": 2160,
+    "hard": 999
+  },
+  "contest": null,
+  "recent": [
+    {
+      "title": "Minimum Insertions to Balance a Parentheses String",
+      "slug": "minimum-insertions-to-balance-a-parentheses-string",
+      "timestamp": 1791575286
+    },
+    {
+      "title": "Remove Outermost Parentheses",
+      "slug": "remove-outermost-parentheses",
+      "timestamp": 1791497534
+    },
+    {
+      "title": "Remove Invalid Parentheses",
+      "slug": "remove-invalid-parentheses",
+      "timestamp": 1791397016
+    },
+    {
+      "title": "Minimum Add to Make Parentheses Valid",
+      "slug": "minimum-add-to-make-parentheses-valid",
+      "timestamp": 1791257423
+    },
+    {
+      "title": "Score of Parentheses",
+      "slug": "score-of-parentheses",
+      "timestamp": 1791256301
+    },
+    {
+      "title": "Valid Parenthesis String",
+      "slug": "valid-parenthesis-string",
+      "timestamp": 1791138497
+    }
+  ]
+}

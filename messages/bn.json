@@ -1,0 +1,367 @@
+{
+  "_comment": "Machine-assisted Bengali translation. Owner: please review wording before launch. Missing keys fall back to English.",
+  "meta": {
+    "title": "অর্ণব কুমার দে · এআই ইঞ্জিনিয়ার",
+    "description": "এজেন্টিক এআই, এলএলএম মূল্যায়ন, RAG, LLMOps ও MLOps নিয়ে কাজ করা এআই ইঞ্জিনিয়ারিংয়ের ছাত্র। নিরাপদ রিট্রিভাল-অগমেন্টেড জেনারেশন নিয়ে গবেষণা।"
+  },
+  "nav": {
+    "home": "হোম",
+    "about": "পরিচিতি",
+    "skills": "দক্ষতা",
+    "experience": "অভিজ্ঞতা",
+    "projects": "প্রজেক্ট",
+    "education": "শিক্ষা",
+    "achievements": "অর্জন",
+    "activity": "কার্যকলাপ",
+    "profiles": "প্রোফাইল",
+    "blog": "ব্লগ",
+    "publications": "প্রকাশনা",
+    "freelance": "ফ্রিল্যান্স",
+    "hiring": "নিয়োগ",
+    "contact": "যোগাযোগ",
+    "resume": "রেজিউমে",
+    "uses": "ব্যবহার করি",
+    "more": "আরও",
+    "skipToContent": "মূল বিষয়বস্তুতে যান",
+    "openMenu": "মেনু খুলুন",
+    "closeMenu": "মেনু বন্ধ করুন",
+    "mainNav": "প্রধান নেভিগেশন"
+  },
+  "theme": {
+    "toggle": "রঙের থিম বদলান",
+    "light": "লাইট",
+    "dark": "ডার্ক"
+  },
+  "language": {
+    "label": "ভাষা বদলান",
+    "current": "বর্তমান ভাষা"
+  },
+  "notifications": {
+    "title": "নতুন কী",
+    "open": "বিজ্ঞপ্তি খুলুন",
+    "empty": "সব দেখা হয়ে গেছে।",
+    "markAllRead": "সব পঠিত হিসেবে চিহ্নিত করুন",
+    "unread": "{count, plural, =0 {কোনো অপঠিত আপডেট নেই} other {#টি অপঠিত আপডেট}}",
+    "types": {
+      "announcement": "ঘোষণা",
+      "post": "ব্লগ পোস্ট",
+      "publication": "প্রকাশনা"
+    }
+  },
+  "announcement": {
+    "dismiss": "ঘোষণা বন্ধ করুন",
+    "label": "ঘোষণা"
+  },
+  "hero": {
+    "greeting": "নমস্কার, আমি",
+    "pitch": "আমি নির্ভরযোগ্য এআই সিস্টেম তৈরি করি: রিট্রিভাল, মূল্যায়ন এবং সেগুলো চালু করার পাইপলাইন।",
+    "viewProjects": "প্রজেক্ট দেখুন",
+    "downloadResume": "রেজিউমে ডাউনলোড",
+    "hireMe": "আমাকে নিয়োগ করুন",
+    "scroll": "স্ক্রল",
+    "sceneLabel": "সংযুক্ত এআই এজেন্টদের প্রতীক হিসেবে উজ্জ্বল নোডের অ্যানিমেটেড নেটওয়ার্ক"
+  },
+  "sections": {
+    "about": {
+      "eyebrow": "০১ · পরিচিতি",
+      "title": "ছাত্র থেকে গবেষক, তারপর ফাউন্ডার্স অফিস"
+    },
+    "skills": {
+      "eyebrow": "০২ · দক্ষতা",
+      "title": "যে টুলগুলো দিয়ে কাজ করি"
+    },
+    "experience": {
+      "eyebrow": "০৩ · অভিজ্ঞতা",
+      "title": "যেখানে কাজ করেছি"
+    },
+    "projects": {
+      "eyebrow": "০৪ · প্রজেক্ট",
+      "title": "নির্বাচিত কাজ"
+    },
+    "education": {
+      "eyebrow": "০৫ · শিক্ষা",
+      "title": "শিক্ষা ও কেরিয়ার পথ"
+    },
+    "achievements": {
+      "eyebrow": "০৬ · অর্জন",
+      "title": "মাইলফলক"
+    },
+    "activity": {
+      "eyebrow": "০৭ · কার্যকলাপ",
+      "title": "সাম্প্রতিক কাজকর্ম"
+    },
+    "profiles": {
+      "eyebrow": "০৮ · প্রোফাইল",
+      "title": "অন্য কোথায় পাবেন"
+    },
+    "blog": {
+      "eyebrow": "লেখালেখি",
+      "title": "ব্লগ ও ভাবনা"
+    },
+    "publications": {
+      "eyebrow": "গবেষণা",
+      "title": "প্রকাশনা"
+    },
+    "freelance": {
+      "eyebrow": "সেবা",
+      "title": "আমার সঙ্গে কাজ করুন"
+    },
+    "testimonials": {
+      "eyebrow": "মতামত",
+      "title": "প্রশংসাপত্র"
+    },
+    "hiring": {
+      "eyebrow": "নিয়োগ",
+      "title": "খালি পদ"
+    },
+    "support": {
+      "eyebrow": "সহায়তা",
+      "title": "আমার ওপেন-সোর্স কাজে সহায়তা করুন"
+    },
+    "contact": {
+      "eyebrow": "যোগাযোগ",
+      "title": "চলুন কিছু তৈরি করি"
+    }
+  },
+  "about": {
+    "now": "এখন",
+    "languages": "ভাষা",
+    "location": "অবস্থান",
+    "stats": {
+      "projects": "প্রজেক্ট",
+      "leetcode": "লিটকোড সমাধান",
+      "repos": "গিটহাব রিপো"
+    },
+    "photoAlt": "অর্ণব কুমার দে-র প্রতিকৃতি"
+  },
+  "skills": {
+    "legend": "সংকেত",
+    "levels": {
+      "using": "ব্যবহার করছি",
+      "exploring": "অন্বেষণ করছি",
+      "learning": "শিখছি"
+    },
+    "levelHint": {
+      "using": "প্রজেক্ট বা কাজে ব্যবহৃত",
+      "exploring": "সক্রিয়ভাবে চেষ্টা করছি",
+      "learning": "এখন পড়ছি"
+    }
+  },
+  "experience": {
+    "present": "বর্তমান"
+  },
+  "projects": {
+    "filterLabel": "প্রজেক্ট ফিল্টার করুন",
+    "filters": {
+      "all": "সব",
+      "ai-llm": "এআই ও এলএলএম",
+      "mlops": "MLOps",
+      "cv": "সিভি",
+      "fullstack": "ফুল-স্ট্যাক",
+      "mobile": "মোবাইল"
+    },
+    "status": {
+      "research": "গবেষণা",
+      "in-progress": "চলছে",
+      "completed": "সম্পন্ন",
+      "live": "লাইভ"
+    },
+    "code": "কোড",
+    "live": "লাইভ ডেমো",
+    "details": "বিস্তারিত",
+    "back": "সব প্রজেক্ট",
+    "highlights": "মূল বিষয়",
+    "stack": "প্রযুক্তি",
+    "overview": "সংক্ষিপ্ত বিবরণ",
+    "linksPending": "লিংক শীঘ্রই আসছে",
+    "githubTitle": "গিটহাব থেকে সরাসরি",
+    "githubSubtitle": "সবচেয়ে বেশি স্টার পাওয়া ও সম্প্রতি আপডেট হওয়া পাবলিক রিপোজিটরি",
+    "stars": "স্টার",
+    "updated": "আপডেট",
+    "viewAllRepos": "সব রিপোজিটরি দেখুন",
+    "noProjects": "এই বিভাগে এখনও কোনো প্রজেক্ট নেই।"
+  },
+  "education": {
+    "learningTitle": "শিক্ষা কর্মসূচি",
+    "learningBadge": "শিক্ষা কর্মসূচি",
+    "roadmapTitle": "যা নিয়ে ভাবছি / পরবর্তীতে যা বানাতে চাই",
+    "ideaBadge": "ভাবনা",
+    "roadmapNote": "এগুলো ভাবনা, সম্পন্ন কাজ নয়।"
+  },
+  "activity": {
+    "github": "গিটহাব অবদান",
+    "contributions": "গত এক বছরে {count}টি অবদান",
+    "recentEvents": "সাম্প্রতিক পাবলিক কার্যকলাপ",
+    "leetcode": "লিটকোড",
+    "solved": "সমাধান",
+    "easy": "সহজ",
+    "medium": "মাঝারি",
+    "hard": "কঠিন",
+    "ranking": "র‍্যাঙ্কিং",
+    "recentSubmissions": "সাম্প্রতিক গৃহীত সমাধান",
+    "linkedin": "লিংকডইন পোস্ট",
+    "linkedinEmpty": "পোস্ট শীঘ্রই এখানে দেখা যাবে।",
+    "viewOnLinkedIn": "লিংকডইনে দেখুন",
+    "teaching": "শিক্ষাদান ও মেন্টরিং",
+    "less": "কম",
+    "more": "বেশি",
+    "staticData": "সংরক্ষিত তথ্য দেখানো হচ্ছে; লাইভ তথ্য এখন পাওয়া যাচ্ছে না।",
+    "events": {
+      "PushEvent": "পুশ করেছেন",
+      "PullRequestEvent": "পুল রিকোয়েস্ট",
+      "CreateEvent": "তৈরি করেছেন",
+      "WatchEvent": "স্টার দিয়েছেন",
+      "IssuesEvent": "ইস্যু",
+      "ForkEvent": "ফর্ক করেছেন",
+      "ReleaseEvent": "রিলিজ করেছেন",
+      "other": "কার্যকলাপ"
+    }
+  },
+  "profiles": {
+    "visit": "প্রোফাইল দেখুন",
+    "comingSoon": "লিংক শীঘ্রই আসছে",
+    "repos": "রিপো",
+    "followers": "ফলোয়ার",
+    "solved": "সমাধান"
+  },
+  "blog": {
+    "readingTime": "{minutes} মিনিটে পড়ুন",
+    "toc": "এই পাতায়",
+    "allTags": "সব",
+    "previous": "আগের",
+    "next": "পরের",
+    "back": "সব পোস্ট",
+    "draft": "খসড়া",
+    "empty": "এখনও কোনো পোস্ট নেই।",
+    "rss": "আরএসএস ফিড",
+    "readPost": "পোস্ট পড়ুন"
+  },
+  "publications": {
+    "status": {
+      "published": "প্রকাশিত",
+      "under-review": "পর্যালোচনাধীন",
+      "preprint": "প্রিপ্রিন্ট",
+      "in-progress": "চলছে"
+    },
+    "copyBibtex": "BibTeX কপি করুন",
+    "copied": "কপি হয়েছে!",
+    "abstract": "সারসংক্ষেপ",
+    "pdf": "PDF",
+    "doi": "DOI",
+    "arxiv": "arXiv",
+    "code": "কোড",
+    "empty": "এখনও কোনো প্রকাশনা নেই।"
+  },
+  "freelance": {
+    "intro": "আমি টিমকে এআই ফিচারের প্রোটোটাইপ তৈরি ও মজবুত করতে এবং তার চারপাশের সফটওয়্যার চালু করতে সাহায্য করি।",
+    "servicesTitle": "সেবাসমূহ",
+    "processTitle": "কীভাবে কাজ করব",
+    "faqTitle": "প্রায়শই জিজ্ঞাসিত প্রশ্ন",
+    "pricingTitle": "মূল্য",
+    "formTitle": "প্রজেক্ট শুরু করুন",
+    "cta": "প্রজেক্ট শুরু করুন"
+  },
+  "hiring": {
+    "intro": "আমি একসঙ্গে কাজ করার মানুষ খুঁজছি।",
+    "requirements": "প্রয়োজনীয়তা",
+    "apply": "আবেদন করুন",
+    "formTitle": "আবেদন করুন"
+  },
+  "support": {
+    "intro": "আমার ওপেন-সোর্স কাজ আপনার কাজে লাগলে এখানে সহায়তা করতে পারেন।",
+    "coffee": "আমাকে একটা কফি খাওয়ান",
+    "sponsors": "গিটহাব স্পনসর",
+    "upi": "UPI-তে পেমেন্ট করতে স্ক্যান করুন",
+    "upiAlt": "অনুদানের জন্য UPI কিউআর কোড"
+  },
+  "contact": {
+    "intro": "ইন্টার্নশিপ, ফ্রিল্যান্স প্রজেক্ট, গবেষণা সহযোগিতা বা কোনো প্রশ্ন আছে? বার্তা পাঠান।",
+    "availability": "প্রাপ্যতা",
+    "timezone": "সময় অঞ্চল",
+    "copyEmail": "ইমেল কপি করুন",
+    "emailCopied": "ইমেল ক্লিপবোর্ডে কপি হয়েছে",
+    "orEmail": "অথবা সরাসরি ইমেল করুন",
+    "socials": "অন্যত্র"
+  },
+  "form": {
+    "name": "নাম",
+    "email": "ইমেল",
+    "subject": "বিষয়",
+    "reason": "কারণ",
+    "message": "বার্তা",
+    "budget": "বাজেট",
+    "timeline": "সময়সীমা",
+    "description": "প্রজেক্টের বিবরণ",
+    "role": "পদ",
+    "portfolio": "পোর্টফোলিও / গিটহাব লিংক",
+    "send": "বার্তা পাঠান",
+    "sending": "পাঠানো হচ্ছে…",
+    "submit": "জমা দিন",
+    "success": "ধন্যবাদ! আপনার বার্তা পাঠানো হয়েছে। শীঘ্রই উত্তর দেব।",
+    "error": "কিছু ভুল হয়েছে। আবার চেষ্টা করুন বা সরাসরি ইমেল করুন।",
+    "rateLimited": "অনেক বেশি বার্তা পাঠানো হয়েছে। কয়েক মিনিট পরে আবার চেষ্টা করুন।",
+    "mailtoFallback": "ইমেল এখনও কনফিগার করা হয়নি, তাই আপনার মেল অ্যাপ খুলবে।",
+    "select": "বেছে নিন…",
+    "reasons": {
+      "internship": "ইন্টার্নশিপ",
+      "freelance": "ফ্রিল্যান্স",
+      "collaboration": "সহযোগিতা",
+      "research": "গবেষণা",
+      "other": "অন্যান্য"
+    },
+    "budgets": {
+      "small": "< ₹২৫ হাজার / $৩০০",
+      "medium": "₹২৫ হাজার–₹১ লাখ / $৩০০–$১.২ হাজার",
+      "large": "> ₹১ লাখ / $১.২ হাজার",
+      "unsure": "এখনও নিশ্চিত নই"
+    },
+    "timelines": {
+      "asap": "যত তাড়াতাড়ি সম্ভব",
+      "month": "এক মাসের মধ্যে",
+      "quarter": "১–৩ মাস",
+      "flexible": "নমনীয়"
+    },
+    "errors": {
+      "required": "এই ঘরটি পূরণ করা আবশ্যক",
+      "email": "সঠিক ইমেল ঠিকানা লিখুন",
+      "min": "অন্তত {min}টি অক্ষর লিখুন",
+      "max": "{max}টি অক্ষরের মধ্যে রাখুন",
+      "url": "সঠিক URL লিখুন"
+    }
+  },
+  "footer": {
+    "builtWith": "Next.js + Three.js দিয়ে তৈরি",
+    "lastUpdated": "শেষ আপডেট",
+    "backToTop": "উপরে ফিরে যান",
+    "rights": "সর্বস্বত্ব সংরক্ষিত।",
+    "navigate": "নেভিগেট",
+    "more": "আরও",
+    "connect": "যোগাযোগ"
+  },
+  "status": {
+    "available": "উপলব্ধ",
+    "unavailable": "এখন উপলব্ধ নই"
+  },
+  "common": {
+    "viewAll": "সব দেখুন",
+    "readMore": "আরও পড়ুন",
+    "external": "(নতুন ট্যাবে খোলে)",
+    "loading": "লোড হচ্ছে…",
+    "close": "বন্ধ করুন"
+  },
+  "resume": {
+    "title": "রেজিউমে",
+    "download": "PDF ডাউনলোড",
+    "fallback": "আপনার ব্রাউজার PDF এখানে দেখাতে পারছে না।",
+    "missing": "রেজিউমের PDF এখনও প্রকাশ করা হয়নি। আপাতত আমার লিংকডইন প্রোফাইল দেখুন।"
+  },
+  "uses": {
+    "title": "যা ব্যবহার করি",
+    "intro": "প্রতিদিন যে টুল, সফটওয়্যার ও সেটআপ ব্যবহার করি।"
+  },
+  "notFound": {
+    "title": "লেটেন্ট স্পেসে হারিয়ে গেছেন",
+    "description": "এই পাতাটি নেই, অথবা সরানো হয়েছে।",
+    "home": "হোমে ফিরুন"
+  }
+}

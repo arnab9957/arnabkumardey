@@ -1,0 +1,446 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ---------- Theme tokens ---------- */
+:root {
+  --bg: #f7f8fb;
+  --bg-elevated: #ffffff;
+  --surface: #ffffff;
+  --surface-2: #f1f4f9;
+  --border: #e2e8f0;
+  --border-strong: #cbd5e1;
+  --fg: #0b1020;
+  --fg-muted: #475569;
+  --fg-subtle: #566275;
+  --accent: #0e7490;
+  --accent-strong: #155e75;
+  --accent-fg: #ffffff;
+  --accent-soft: rgb(14 116 144 / 0.1);
+  --warm: #c2410c;
+  --warm-fg: #ffffff;
+  --warm-soft: rgb(194 65 12 / 0.1);
+  --success: #15803d;
+  --ring: #0e7490;
+  --glass: rgb(255 255 255 / 0.72);
+  --grain-opacity: 0.035;
+  --aurora-1: rgb(14 116 144 / 0.16);
+  --aurora-2: rgb(124 58 237 / 0.1);
+  --aurora-3: rgb(194 65 12 / 0.08);
+  color-scheme: light;
+}
+
+.dark {
+  --bg: #070a12;
+  --bg-elevated: #0b101c;
+  --surface: #0e1424;
+  --surface-2: #131b30;
+  --border: #1e2740;
+  --border-strong: #2b3657;
+  --fg: #e6eaf2;
+  --fg-muted: #94a3b8;
+  --fg-subtle: #7c8aa3;
+  --accent: #22d3ee;
+  --accent-strong: #67e8f9;
+  --accent-fg: #04111a;
+  --accent-soft: rgb(34 211 238 / 0.12);
+  --warm: #fb923c;
+  --warm-fg: #1a0a02;
+  --warm-soft: rgb(251 146 60 / 0.12);
+  --success: #4ade80;
+  --ring: #22d3ee;
+  --glass: rgb(9 13 24 / 0.66);
+  --grain-opacity: 0.05;
+  --aurora-1: rgb(34 211 238 / 0.14);
+  --aurora-2: rgb(139 92 246 / 0.12);
+  --aurora-3: rgb(251 146 60 / 0.06);
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-bg-elevated: var(--bg-elevated);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-fg: var(--fg);
+  --color-fg-muted: var(--fg-muted);
+  --color-fg-subtle: var(--fg-subtle);
+  --color-accent: var(--accent);
+  --color-accent-strong: var(--accent-strong);
+  --color-accent-fg: var(--accent-fg);
+  --color-accent-soft: var(--accent-soft);
+  --color-warm: var(--warm);
+  --color-warm-fg: var(--warm-fg);
+  --color-warm-soft: var(--warm-soft);
+  --color-success: var(--success);
+  --color-ring: var(--ring);
+
+  --font-sans: var(--font-inter), var(--font-noto), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-space-grotesk), var(--font-noto), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --radius-card: 14px;
+  --container-site: 72rem;
+}
+
+/* ---------- Base ---------- */
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-sans);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  ::selection {
+    background: var(--accent);
+    color: var(--accent-fg);
+  }
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+  [id] {
+    scroll-margin-top: 6rem;
+  }
+}
+
+/* Lenis */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis:not(.lenis-autoToggle).lenis-stopped {
+  overflow: clip;
+}
+.lenis [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+/* ---------- Utilities ---------- */
+@utility container-site {
+  width: 100%;
+  max-width: var(--container-site);
+  margin-inline: auto;
+  padding-inline: clamp(1rem, 4vw, 2rem);
+}
+
+@utility section-pad {
+  padding-block: clamp(3.5rem, 7vw, 6rem);
+}
+
+/* Home page only: skip layout/paint of off-screen sections until they approach the viewport.
+   (Not on standalone pages, where the first section is on screen and the 900px placeholder
+   would cause a layout shift on first paint.) */
+.cv-sections > .section-pad {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 900px;
+}
+
+/* Timeline accent line starts empty; GSAP scrubs it in (components/sections/timeline-track.tsx).
+   Without JS or with reduced motion it is simply drawn in full. */
+@media (prefers-reduced-motion: no-preference) {
+  html.js .timeline-progress {
+    transform: scaleY(0);
+  }
+}
+
+/* Set briefly while jumping to an in-page anchor (see lib/lenis.ts): renders every section once so
+   the scroll target is computed against real heights, which contain-intrinsic-size:auto then remembers. */
+html.cv-measure .section-pad {
+  content-visibility: visible;
+}
+
+@utility text-display {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 7vw + 0.5rem, 5rem);
+  font-weight: 700;
+  line-height: 1.02;
+  letter-spacing: -0.035em;
+}
+
+@utility text-h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 3vw + 0.75rem, 2.75rem);
+  font-weight: 600;
+}
+
+@utility glass {
+  background: var(--glass);
+  backdrop-filter: blur(14px) saturate(160%);
+  -webkit-backdrop-filter: blur(14px) saturate(160%);
+}
+
+@utility text-gradient {
+  background: linear-gradient(100deg, var(--fg) 20%, var(--accent) 60%, var(--warm) 110%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Animated gradient border: put on a wrapper; child gets the surface. */
+@utility gradient-border {
+  position: relative;
+  border-radius: var(--radius-card);
+  background:
+    linear-gradient(var(--surface), var(--surface)) padding-box,
+    conic-gradient(
+        from var(--border-angle, 0deg),
+        var(--border) 0deg,
+        var(--accent) 60deg,
+        var(--border) 120deg,
+        var(--border) 240deg,
+        var(--warm) 300deg,
+        var(--border) 360deg
+      )
+      border-box;
+  border: 1px solid transparent;
+}
+
+@property --border-angle {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+
+@keyframes border-spin {
+  to {
+    --border-angle: 360deg;
+  }
+}
+
+@keyframes aurora {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(4%, -3%, 0) scale(1.08);
+  }
+}
+
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes pulse-dot {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 color-mix(in srgb, var(--success) 60%, transparent);
+  }
+  50% {
+    box-shadow: 0 0 0 6px transparent;
+  }
+}
+
+/* Animating a registered custom property repaints every frame, so keep it to desktop + motion-OK. */
+@media (min-width: 768px) and (prefers-reduced-motion: no-preference) {
+  .gradient-border-animated {
+    animation: border-spin 6s linear infinite;
+  }
+  .gradient-border-hover:hover {
+    animation: border-spin 4s linear infinite;
+  }
+}
+
+.animate-aurora {
+  animation: aurora 18s ease-in-out infinite;
+}
+.animate-marquee {
+  animation: marquee 40s linear infinite;
+}
+.animate-pulse-dot {
+  animation: pulse-dot 2s ease-in-out infinite;
+}
+
+/* Grain overlay (SVG turbulence as a data URI; no network request) */
+.grain {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  opacity: var(--grain-opacity);
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.footer-link {
+  display: inline-flex;
+  min-height: 2.25rem;
+  align-items: center;
+  color: var(--fg-muted);
+  transition: color 0.2s;
+}
+.footer-link:hover {
+  color: var(--accent);
+}
+
+/* ---------- Long-form content (blog / publications) ---------- */
+.prose-site {
+  color: var(--fg-muted);
+  font-size: 1.0625rem;
+  line-height: 1.8;
+}
+.prose-site > * + * {
+  margin-top: 1.25em;
+}
+.prose-site h2,
+.prose-site h3 {
+  color: var(--fg);
+  margin-top: 2.2em;
+  scroll-margin-top: 6rem;
+}
+.prose-site h2 {
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+.prose-site h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+.prose-site a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.prose-site strong {
+  color: var(--fg);
+}
+.prose-site ul,
+.prose-site ol {
+  padding-left: 1.4em;
+}
+.prose-site ul {
+  list-style: disc;
+}
+.prose-site ol {
+  list-style: decimal;
+}
+.prose-site li + li {
+  margin-top: 0.4em;
+}
+.prose-site blockquote {
+  border-left: 3px solid var(--warm);
+  background: var(--warm-soft);
+  padding: 0.9em 1.2em;
+  border-radius: 0 12px 12px 0;
+  color: var(--fg);
+}
+.prose-site :not(pre) > code {
+  font-family: var(--font-mono);
+  font-size: 0.88em;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0.15em 0.4em;
+  color: var(--fg);
+}
+.prose-site pre {
+  font-family: var(--font-mono);
+  font-size: 0.88rem;
+  line-height: 1.7;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1.1em 1.25em;
+  overflow-x: auto;
+}
+.prose-site table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+.prose-site th,
+.prose-site td {
+  border: 1px solid var(--border);
+  padding: 0.5em 0.75em;
+  text-align: left;
+}
+.prose-site img {
+  border-radius: 14px;
+}
+/* Shiki dual theme: light colours by default, dark under .dark */
+.prose-site pre code span {
+  color: var(--shiki-light);
+}
+.dark .prose-site pre code span {
+  color: var(--shiki-dark);
+}
+
+/* ---------- Scroll reveal (see components/ui/reveal.tsx) ---------- */
+html.reveal-instant [data-reveal] {
+  transition: none !important;
+}
+@media (prefers-reduced-motion: no-preference) {
+  html.js [data-reveal]:not([data-revealed]) {
+    opacity: 0;
+    transform: translate3d(0, 24px, 0);
+  }
+  html.js [data-reveal] {
+    transition:
+      opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+      transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  [data-reveal-group] > [data-reveal]:nth-child(2) {
+    transition-delay: 70ms;
+  }
+  [data-reveal-group] > [data-reveal]:nth-child(3) {
+    transition-delay: 140ms;
+  }
+  [data-reveal-group] > [data-reveal]:nth-child(4) {
+    transition-delay: 210ms;
+  }
+  [data-reveal-group] > [data-reveal]:nth-child(5) {
+    transition-delay: 280ms;
+  }
+  [data-reveal-group] > [data-reveal]:nth-child(6) {
+    transition-delay: 350ms;
+  }
+  [data-reveal-group] > [data-reveal]:nth-child(n + 7) {
+    transition-delay: 420ms;
+  }
+}
+
+/* Phones: skip continuously animated, blur-heavy decoration to save paint time. */
+@media (max-width: 767px) {
+  .animate-aurora {
+    animation: none;
+  }
+  .grain {
+    display: none;
+  }
+}
