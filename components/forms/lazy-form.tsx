@@ -11,19 +11,22 @@ const FreelanceForm = dynamic(() => import("./freelance-form").then((m) => m.Fre
   ssr: false,
 });
 
+const HiringForm = dynamic(() => import("./hiring-form").then((m) => m.HiringForm), {
+  ssr: false,
+});
+
 const forms = { contact: ContactForm, freelance: FreelanceForm };
+
+type Props = { className?: string } & (
+  { kind: keyof typeof forms } | { kind: "hiring"; roles: { id: string; title: string }[] }
+);
 
 /**
  * Mounts the form when it comes within 600px of the viewport. The placeholder reserves the
  * form's rendered height (fields stack below `sm`), so mounting never shifts the page.
  */
-export function LazyForm({
-  kind,
-  className = "min-h-[647px] sm:min-h-[459px]",
-}: {
-  kind: keyof typeof forms;
-  className?: string;
-}) {
+export function LazyForm(props: Props) {
+  const { className = "min-h-[647px] sm:min-h-[459px]" } = props;
   const ref = useRef<HTMLDivElement>(null);
   const [show, setShow] = useState(false);
 
@@ -43,10 +46,17 @@ export function LazyForm({
     return () => io.disconnect();
   }, []);
 
-  const Form = forms[kind];
+  let form: React.ReactNode = null;
+  if (show) {
+    if (props.kind === "hiring") form = <HiringForm roles={props.roles} />;
+    else {
+      const Form = forms[props.kind];
+      form = <Form />;
+    }
+  }
   return (
     <div ref={ref} className={className}>
-      {show && <Form />}
+      {form}
     </div>
   );
 }

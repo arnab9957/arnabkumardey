@@ -1,6 +1,6 @@
 # Arnab Kumar Dey: portfolio
 
-Personal site built with Next.js 15 (App Router), TypeScript, Tailwind CSS v4, React Three Fiber, Framer Motion, GSAP and next-intl. Available in English, Bengali and Hindi.
+Personal site built with Next.js 15 (App Router), TypeScript, Tailwind CSS v4, React Three Fiber, Framer Motion and next-intl. Available in English, Bengali and Hindi.
 
 - [Quick start](#quick-start)
 - [Before launch: owner checklist](#before-launch-owner-checklist)

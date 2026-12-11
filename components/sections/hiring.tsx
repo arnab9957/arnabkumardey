@@ -5,7 +5,7 @@ import { loc } from "@/lib/utils";
 import { Section, subHeadings } from "@/components/ui/section";
 import { RevealGroup, RevealItem, Reveal } from "@/components/ui/reveal";
 import { Button } from "@/components/ui/button";
-import { HiringForm } from "@/components/forms/hiring-form";
+import { LazyForm } from "@/components/forms/lazy-form";
 
 export async function Hiring({ as, withForm = true }: { as?: "h1" | "h2"; withForm?: boolean }) {
   const { H3, H4 } = subHeadings(as);
@@ -59,7 +59,10 @@ export async function Hiring({ as, withForm = true }: { as?: "h1" | "h2"; withFo
             {t("hiring.formTitle")}
           </H3>
           <div className="gradient-border p-5 sm:p-7">
-            <HiringForm roles={hiringRoles.map((r) => ({ id: r.id, title: r.title }))} />
+            <LazyForm
+              kind="hiring"
+              roles={hiringRoles.map((r) => ({ id: r.id, title: r.title }))}
+            />
           </div>
         </Reveal>
       )}

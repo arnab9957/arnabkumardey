@@ -3,87 +3,53 @@
 import { useEffect, useRef } from "react";
 
 /**
- * Vertical timeline whose accent line draws itself as you scroll (GSAP ScrollTrigger, scrubbed).
- * GSAP is imported only once the timeline approaches the viewport, keeping it off the critical path.
- * ScrollTrigger.refresh() momentarily resets the scroll position to measure, which would cancel a
- * smooth anchor jump or touch momentum, so setup and refreshes wait until scrolling is idle.
- * Under reduced motion the line is simply shown in full.
+ * Vertical timeline whose accent line draws itself as you scroll. Plain scroll + rAF, no animation
+ * library: the line starts when the track's top reaches 70% of the viewport and is complete when
+ * its bottom reaches 60%. Positions are read on every frame, so height changes from
+ * content-visibility sections need no refresh. Work only happens while the track is near view.
+ * Under reduced motion (or before JS) the line is drawn in full by CSS (.timeline-progress).
  */
-/** Run `fn` once the page has not scrolled for `quiet` ms. Returns a cancel function. */
-function whenScrollIdle(fn: () => void, quiet = 200) {
-  let timer = window.setTimeout(run, quiet);
-  function onScroll() {
-    window.clearTimeout(timer);
-    timer = window.setTimeout(run, quiet);
-  }
-  function run() {
-    window.removeEventListener("scroll", onScroll);
-    fn();
-  }
-  window.addEventListener("scroll", onScroll, { passive: true });
-  return () => {
-    window.clearTimeout(timer);
-    window.removeEventListener("scroll", onScroll);
-  };
-}
-
 export function TimelineTrack({ children }: { children: React.ReactNode }) {
   const root = useRef<HTMLDivElement>(null);
   const line = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    let cleanup = () => {};
-    let cancelled = false;
+    const el = root.current;
+    const bar = line.current;
+    if (!el || !bar || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
-    const start = async () => {
-      const [{ default: gsap }, { ScrollTrigger }] = await Promise.all([
-        import("gsap"),
-        import("gsap/ScrollTrigger"),
-      ]);
-      if (cancelled || !root.current || !line.current) return;
-      gsap.registerPlugin(ScrollTrigger);
-      // Resizes are handled below (debounced, idle-only); mobile URL-bar resizes fire mid-scroll.
-      ScrollTrigger.config({ autoRefreshEvents: "visibilitychange,DOMContentLoaded,load" });
-      const tween = gsap.fromTo(
-        line.current,
-        { scaleY: 0 },
-        {
-          scaleY: 1,
-          ease: "none",
-          scrollTrigger: { trigger: root.current, start: "top 70%", end: "bottom 60%", scrub: 0.6 },
-        },
-      );
-      // Sections use content-visibility:auto, so page height changes as they render;
-      // keep trigger positions in sync (debounced).
-      let cancelIdle = () => {};
-      const ro = new ResizeObserver(() => {
-        cancelIdle();
-        cancelIdle = whenScrollIdle(() => ScrollTrigger.refresh());
-      });
-      ro.observe(document.body);
-      cleanup = () => {
-        ro.disconnect();
-        cancelIdle();
-        tween.scrollTrigger?.kill();
-        tween.kill();
-      };
+    // Eases the line towards the scroll position, like a scrubbed tween.
+    bar.style.transition = "transform 0.4s cubic-bezier(0.22, 1, 0.36, 1)";
+    let frame = 0;
+    const update = () => {
+      frame = 0;
+      const vh = window.innerHeight;
+      const { top, height } = el.getBoundingClientRect();
+      const progress = Math.min(1, Math.max(0, (0.7 * vh - top) / (height + 0.1 * vh)));
+      bar.style.transform = `scaleY(${progress})`;
+    };
+    const schedule = () => {
+      if (!frame) frame = requestAnimationFrame(update);
     };
 
-    const io = new IntersectionObserver(
-      ([entry]) => {
-        if (!entry?.isIntersecting) return;
-        io.disconnect();
-        cleanup = whenScrollIdle(() => void start());
-      },
-      { rootMargin: "400px 0px" },
-    );
-    if (root.current) io.observe(root.current);
+    let listening = false;
+    const listen = (on: boolean) => {
+      if (on === listening) return;
+      listening = on;
+      const method = on ? "addEventListener" : "removeEventListener";
+      window[method]("scroll", schedule, { passive: true });
+      window[method]("resize", schedule, { passive: true });
+      if (on) schedule();
+    };
+    const io = new IntersectionObserver(([entry]) => listen(entry?.isIntersecting ?? false), {
+      rootMargin: "200px 0px",
+    });
+    io.observe(el);
 
     return () => {
-      cancelled = true;
       io.disconnect();
-      cleanup();
+      listen(false);
+      cancelAnimationFrame(frame);
     };
   }, []);
 

@@ -13,7 +13,7 @@ const eslintConfig = [
       "@typescript-eslint/no-unused-vars": ["warn", { argsIgnorePattern: "^_" }],
     },
   },
-  { ignores: [".next/**", "node_modules/**", "next-env.d.ts"] },
+  { ignores: [".next/**", ".next-test/**", "node_modules/**", "next-env.d.ts"] },
 ];
 
 export default eslintConfig;
