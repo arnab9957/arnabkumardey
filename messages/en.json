@@ -58,7 +58,8 @@
     "downloadResume": "Download resume",
     "hireMe": "Hire me",
     "scroll": "Scroll",
-    "sceneLabel": "Animated network of glowing nodes representing connected AI agents"
+    "sceneLabel": "Animated network of glowing nodes representing connected AI agents",
+    "sceneLabelAvatar": "3D portrait of Arnab Kumar Dey surrounded by an animated network of AI agents"
   },
   "sections": {
     "about": {

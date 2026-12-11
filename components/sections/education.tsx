@@ -33,7 +33,7 @@ export async function Education({ as }: { as?: "h1" | "h2" }) {
                   </span>
                   <Reveal
                     as="article"
-                    className="border-border bg-surface/70 rounded-[14px] border p-5"
+                    className="border-border bg-surface/70 rounded-card border p-5"
                   >
                     <H3 className="text-lg font-semibold">{loc(e.degree, locale)}</H3>
                     <p className="text-accent">
@@ -58,7 +58,7 @@ export async function Education({ as }: { as?: "h1" | "h2" }) {
               <Reveal
                 key={l.id}
                 as="article"
-                className="border-border bg-surface/70 rounded-[14px] border p-5"
+                className="border-border bg-surface/70 rounded-card border p-5"
               >
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <H4 className="font-semibold">
@@ -89,7 +89,7 @@ export async function Education({ as }: { as?: "h1" | "h2" }) {
               <RevealItem
                 as="li"
                 key={r.id}
-                className="border-border-strong bg-surface/40 rounded-[14px] border border-dashed p-5"
+                className="border-border-strong bg-surface/40 rounded-card border border-dashed p-5"
               >
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <H4 className="font-semibold">{loc(r.title, locale)}</H4>

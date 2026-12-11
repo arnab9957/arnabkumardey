@@ -1,12 +1,41 @@
 "use client";
 
-import { useState } from "react";
+import { lazy, Suspense, useEffect, useState } from "react";
 import { Canvas } from "@react-three/fiber";
 import { AdaptiveDpr, PerformanceMonitor } from "@react-three/drei";
 import { Bloom, EffectComposer } from "@react-three/postprocessing";
+import { siteConfig } from "@/siteConfig";
+import { useMediaQuery } from "@/hooks/use-media";
 import { AgentNetwork, type NetworkPalette } from "./agent-network";
+// Own chunk: the GLTF loader and meshopt decoder are only fetched when the avatar is shown.
+const AvatarModel = lazy(() =>
+  import("./avatar-model").then((mod) => ({ default: mod.AvatarModel })),
+);
+
+/** The 3D portrait only on wide, landscape screens: on phones and portrait tablets the network
+ * sits behind the headline, and the model download would cost mobile performance. */
+const AVATAR_QUERY = "(min-width: 768px) and (min-aspect-ratio: 23/20)";
 
 export type SceneQuality = "high" | "low";
+
+/**
+ * Checks the model file exists before mounting the loader, so a missing file means "no avatar"
+ * rather than an uncaught loader error in the console. Only runs when the avatar would show.
+ */
+function useModelAvailable(url: string, wanted: boolean) {
+  const [available, setAvailable] = useState(false);
+  useEffect(() => {
+    if (!wanted || !url) return;
+    let cancelled = false;
+    fetch(url, { method: "HEAD" })
+      .then((res) => !cancelled && setAvailable(res.ok))
+      .catch(() => !cancelled && setAvailable(false));
+    return () => {
+      cancelled = true;
+    };
+  }, [url, wanted]);
+  return available;
+}
 
 const palettes: Record<"dark" | "light", NetworkPalette> = {
   dark: { primary: "#22d3ee", warm: "#fb923c", violet: "#a78bfa", line: "#38bdf8" },
@@ -30,6 +59,9 @@ export default function HeroScene({ quality, animate, visible, theme, pointer }:
   const low = quality === "low" || degraded;
   const dark = theme === "dark";
   const bloom = !low && dark;
+  const roomForAvatar = useMediaQuery(AVATAR_QUERY);
+  const wantAvatar = Boolean(siteConfig.avatarModel) && roomForAvatar;
+  const showAvatar = useModelAvailable(siteConfig.avatarModel, wantAvatar) && wantAvatar;
 
   return (
     <Canvas
@@ -51,10 +83,21 @@ export default function HeroScene({ quality, animate, visible, theme, pointer }:
         palette={palettes[theme]}
         glow={bloom ? 1.8 : 1}
         additive={dark}
-        showCore={!low}
+        showCore={!low && !showAvatar}
         distortCore={!low && animate}
         pointer={pointer}
       />
+      {showAvatar && (
+        // Loads after the network is on screen; a missing or broken model renders nothing.
+        <Suspense fallback={null}>
+          <AvatarModel
+            url={siteConfig.avatarModel}
+            animate={animate}
+            theme={theme}
+            pointer={pointer}
+          />
+        </Suspense>
+      )}
       {bloom && (
         <EffectComposer multisampling={0}>
           <Bloom mipmapBlur intensity={0.55} luminanceThreshold={0.9} luminanceSmoothing={0.2} />

@@ -159,6 +159,20 @@ LinkedIn offers no public API for a person's posts, and scraping breaks its term
 
 Each embed loads only when it scrolls into view. While the list is empty, the Activity section shows a link to your LinkedIn profile.
 
+## 3D portrait
+
+The hero can show a 3D model of you on the right, inside the network animation. The model turns towards the mouse and floats gently. It is off until you add a model.
+
+1. Make a `.glb` file from a photo with an image-to-3D tool, such as Meshy, Tripo or Hunyuan3D. Use `public/profile.jpg`, or another photo with nothing personal in the background, and export **GLB with textures**.
+2. Save it as `raw/avatar.glb`. The `raw/` folder is git-ignored.
+3. Compress it (aim for about 2 MB or less):
+   ```bash
+   npx @gltf-transform/cli optimize raw/avatar.glb public/models/avatar.glb --compress meshopt --texture-compress webp --texture-size 1024
+   ```
+4. Turn it on: set the environment variable `NEXT_PUBLIC_AVATAR_MODEL=/models/avatar.glb` (in Vercel, then redeploy), or write the path into `avatarModel` in `siteConfig.ts`.
+
+The model loads only after the page has painted, and only on wide, landscape screens (768px and up). Phones and portrait tablets never download it. If the file is missing or broken, the hero shows the network animation alone. Set `avatarModel: ""` to turn it off.
+
 ## Announcements
 
 Edit `content/announcements.json`. Each item appears only between `startDate` and `endDate` (inclusive, `YYYY-MM-DD`). Visitors can dismiss an announcement, and the dismissal is remembered in their browser.
@@ -224,13 +238,13 @@ Tech and skill icons come from a single SVG sprite (`public/icons.svg`), which k
 
 ## Environment variables
 
-| Variable               | Required      | Purpose                                                                                    |
-| ---------------------- | ------------- | ------------------------------------------------------------------------------------------ |
+| Variable               | Required           | Purpose                                                                                                                                                                                                               |
+| ---------------------- | ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `NEXT_PUBLIC_SITE_URL` | optional on Vercel | Public URL, e.g. `https://arnab.dev`. Used for canonical URLs, sitemap, RSS and OG images. On Vercel it defaults to the project's production domain (your custom domain once it is primary); set it only to override. |
-| `GITHUB_TOKEN`         | recommended   | Read-only token with no scopes. Enables the contribution calendar and raises rate limits.  |
-| `RESEND_API_KEY`       | optional      | Sends form submissions. Without it, forms fall back to `mailto:`.                          |
-| `RESEND_FROM`          | optional      | Verified sender address for Resend.                                                        |
-| `CONTACT_TO_EMAIL`     | optional      | Inbox for submissions. Defaults to the address in `siteConfig.ts`.                         |
+| `GITHUB_TOKEN`         | recommended        | Read-only token with no scopes. Enables the contribution calendar and raises rate limits.                                                                                                                             |
+| `RESEND_API_KEY`       | optional           | Sends form submissions. Without it, forms fall back to `mailto:`.                                                                                                                                                     |
+| `RESEND_FROM`          | optional           | Verified sender address for Resend.                                                                                                                                                                                   |
+| `CONTACT_TO_EMAIL`     | optional           | Inbox for submissions. Defaults to the address in `siteConfig.ts`.                                                                                                                                                    |
 
 Never commit `.env.local`.
 

@@ -14,6 +14,8 @@ const siteUrl =
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
+  // Lets a test build use its own folder (NEXT_DIST_DIR=.next-test) without disturbing `npm run dev`.
+  distDir: process.env.NEXT_DIST_DIR || ".next",
   env: { NEXT_PUBLIC_BUILD_DATE: new Date().toISOString(), NEXT_PUBLIC_SITE_URL: siteUrl },
   images: {
     formats: ["image/avif", "image/webp"],

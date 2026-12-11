@@ -20,7 +20,7 @@ export async function Hero() {
       aria-labelledby="hero-title"
       className="relative isolate -mt-[4.5rem] flex min-h-[100svh] items-center pt-24 pb-16"
     >
-      <HeroVisual label={t("sceneLabel")} />
+      <HeroVisual label={t(siteConfig.avatarModel ? "sceneLabelAvatar" : "sceneLabel")} />
       <div className="container-site">
         <div className="max-w-2xl space-y-7">
           <StatusPill />

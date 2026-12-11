@@ -9,3 +9,9 @@ next-env.d.ts
 
 .vercel
 .env*
+
+# Uncompressed 3D model exports (compressed copies live in public/models)
+raw/
+
+# Test builds (NEXT_DIST_DIR)
+.next-test/

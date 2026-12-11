@@ -21,6 +21,11 @@ export const siteConfig = {
   resume: "/Arnab_Kumar_Dey_Resume.pdf",
   /** Portrait in /public, 4:5. Cropped so no street address or sign is visible. */
   profileImage: "/profile.jpg" as string,
+  /**
+   * 3D portrait in the hero (a compressed .glb in /public/models). Empty = off.
+   * Set to "/models/avatar.glb" once the model is added; see README → "3D portrait".
+   */
+  avatarModel: (process.env.NEXT_PUBLIC_AVATAR_MODEL ?? "") as string,
   features: {
     blog: true,
     publications: true,
