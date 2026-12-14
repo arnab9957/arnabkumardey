@@ -17,6 +17,14 @@ const nextConfig: NextConfig = {
   // Lets a test build use its own folder (NEXT_DIST_DIR=.next-test) without disturbing `npm run dev`.
   distDir: process.env.NEXT_DIST_DIR || ".next",
   env: { NEXT_PUBLIC_BUILD_DATE: new Date().toISOString(), NEXT_PUBLIC_SITE_URL: siteUrl },
+  // English used to live under /en; it now lives at the root. Permanent (308) redirects keep
+  // old links and anything search engines already saw pointing at the right page.
+  async redirects() {
+    return [
+      { source: "/en", destination: "/", permanent: true },
+      { source: "/en/:path*", destination: "/:path*", permanent: true },
+    ];
+  },
   images: {
     formats: ["image/avif", "image/webp"],
     remotePatterns: [

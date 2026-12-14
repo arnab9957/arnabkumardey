@@ -6,7 +6,11 @@ export type AppLocale = (typeof locales)[number];
 export const routing = defineRouting({
   locales,
   defaultLocale: "en",
-  localePrefix: "always",
+  // English lives at the root ("/", "/about"); Bengali and Hindi keep "/bn", "/hi".
+  localePrefix: "as-needed",
+  // "/" always serves English (no Accept-Language redirect), so search engines index one
+  // stable root; visitors switch language with the language menu.
+  localeDetection: false,
   // hreflang/canonical tags are emitted per page from NEXT_PUBLIC_SITE_URL (lib/seo.tsx);
   // the middleware's request-host `Link` headers would only contradict them.
   alternateLinks: false,

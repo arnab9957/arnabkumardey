@@ -25,7 +25,7 @@ Requires Node.js 20 or newer.
 ```bash
 npm install
 cp .env.example .env.local   # every variable is optional for local work
-npm run dev                  # http://localhost:3000 (redirects to /en)
+npm run dev                  # http://localhost:3000 (English at the root)
 ```
 
 | Script                               | What it does                                                              |
@@ -93,7 +93,7 @@ Rules worth keeping: only list real achievements, employers, metrics and publica
 
 ## Blog posts
 
-Add a `.mdx` file to `content/blog/`. The file name becomes the URL slug: `content/blog/rag-evals.mdx` is served at `/en/blog/rag-evals`.
+Add a `.mdx` file to `content/blog/`. The file name becomes the URL slug: `content/blog/rag-evals.mdx` is served at `/blog/rag-evals` (and `/bn/blog/rag-evals`, `/hi/blog/rag-evals`).
 
 ```mdx
 ---
@@ -226,7 +226,7 @@ Your email address is shown with a copy button. Your phone number is never displ
 - UI strings live in `messages/en.json`, `messages/bn.json` and `messages/hi.json`. Keep the keys identical in all three; any key missing from bn or hi falls back to English.
 - Content strings use `{ en, bn?, hi? }` in `content/*.ts`.
 - Bengali and Devanagari fonts load only on their own locale.
-- URLs always carry the locale (`/en/…`, `/bn/…`, `/hi/…`), and each page emits hreflang alternates.
+- English lives at the root (`/`, `/about`); Bengali and Hindi are prefixed (`/bn/…`, `/hi/…`). Old `/en/…` links redirect permanently to the root. `/` always serves English (no browser-language redirect), and each page emits hreflang alternates.
 
 ## Icons
 

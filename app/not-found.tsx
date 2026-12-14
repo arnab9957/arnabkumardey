@@ -16,7 +16,7 @@ export default function RootNotFound() {
         <main style={{ textAlign: "center" }}>
           <h1 style={{ fontSize: "4rem", margin: 0 }}>404</h1>
           <p>Page not found.</p>
-          <Link href="/en" style={{ color: "#22d3ee" }}>
+          <Link href="/" style={{ color: "#22d3ee" }}>
             Go home
           </Link>
         </main>

@@ -3,10 +3,15 @@ import { routing } from "@/i18n/routing";
 import { siteConfig } from "@/siteConfig";
 import { hasFeed } from "@/lib/mdx";
 
-/** Path without locale, e.g. "/projects/modelops" or "/" */
+/**
+ * Absolute URL for a path without locale, e.g. "/projects/modelops" or "/".
+ * The default locale (English) has no prefix: "/" and "/about"; others get "/bn", "/hi".
+ */
 export function localizedUrl(locale: string, path: string) {
-  const clean = path === "/" ? "" : path;
-  return `${siteConfig.url.replace(/\/$/, "")}/${locale}${clean}`;
+  const base = siteConfig.url.replace(/\/$/, "");
+  const prefix = locale === routing.defaultLocale ? "" : `/${locale}`;
+  if (path === "/") return `${base}${prefix || "/"}`;
+  return `${base}${prefix}${path}`;
 }
 
 export function alternates(locale: string, path: string): Metadata["alternates"] {
